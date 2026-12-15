@@ -6,7 +6,7 @@ A water-saving chatbot for Filipino households and student boarders.
 ## Features
 Keyword retrieval from `knowledge/`, tools for daily use, monthly bill and leak loss, and conversation memory.
 
-## Setup (Windows, Python 3.11 or 3.12)
+## Setup (Windows, Python 3.13)
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
