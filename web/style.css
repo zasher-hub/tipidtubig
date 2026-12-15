@@ -1,0 +1,22 @@
+:root {
+  font: 16px/1.5 "Nunito Sans", system-ui, sans-serif;
+  color: #0b2f4a;
+  background: #eaf6fb;
+}
+body { margin: 0; padding: 1rem; }
+main { max-width: 44rem; margin: 3rem auto; }
+header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.3rem); }
+header p { margin: .25rem 0; }
+#status { min-height: 1.5em; color: #2b5876; }
+article { border: 1px solid #b9dcea; background: white; padding: .7rem .9rem; margin: .6rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+article.user { background: #d3eefb; }
+form { display: grid; gap: .5rem; margin-top: 1.2rem; }
+textarea, button { font: inherit; }
+textarea { padding: .6rem; border: 1px solid #3d7ea6; border-radius: .3rem; }
+button { width: fit-content; padding: .45rem .8rem; border: 0; border-radius: .3rem; background: #0a6c9f; color: white; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+h1 { font-family: "Baloo 2", system-ui, sans-serif; color: #0a6c9f; }
+header { border-bottom: 6px solid #27b4d9; border-radius: 0 0 50% 50% / 0 0 14px 14px; padding-bottom: 1rem; }
+article { border-radius: 1rem 1rem 1rem .2rem; }
+article.user { border-radius: 1rem 1rem .2rem 1rem; }
