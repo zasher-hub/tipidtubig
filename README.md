@@ -3,6 +3,8 @@
 A water-saving chatbot for Filipino households and student boarders.
 **SDG 6: Clean Water and Sanitation.** Built on the DS314 starter.
 
+**Use case:** wasted water and hidden leaks raise bills. TipidTubig gives short water-saving advice and estimates in English, Filipino or Taglish.
+
 ## Features
 Keyword retrieval from `knowledge/`, tools for daily use, monthly bill and leak loss, and conversation memory.
 
@@ -21,7 +23,10 @@ Skip the copy line if you already have `.env`. Put your `GEMINI_API_KEY` in it, 
 ## Deploy on Render
 Build: `pip install -r requirements.txt`
 Start: `python -m uvicorn main:app --host 0.0.0.0 --port $PORT`
-Set `GEMINI_API_KEY` and `PYTHON_VERSION` (a full 3.12 version number).
+Set `GEMINI_API_KEY` and `PYTHON_VERSION` (a full 3.13 version number, for example 3.13.15).
+
+## Data sources
+Short notes in `knowledge/`, no synthetic datasets: DENR tips reported by Manila Bulletin (2024), Maynilad tips reported by Inquirer (2014), and WHO and CDC water treatment guidance. Links are inside each file.
 
 ## Known limitations
 - Keyword search misses synonyms and depends on English keywords.
@@ -31,4 +36,4 @@ Set `GEMINI_API_KEY` and `PYTHON_VERSION` (a full 3.12 version number).
 - The knowledge base is small and partly based on news reports of agency advice.
 
 ## Links
-GitHub: _add_  |  App: _add_
+GitHub: https://github.com/zasher-hub/tipidtubig  |  App: https://tipidtubig.onrender.com
